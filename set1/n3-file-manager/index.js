@@ -1,3 +1,7 @@
+// Name: Dan Justin C. Ferrer
+// Section: IV-BSIT-B
+// Activity: N3 - File Manager with fs and path
+// Date: November 26, 2026
 
 const fs = require('fs');
 const path = require('path');
