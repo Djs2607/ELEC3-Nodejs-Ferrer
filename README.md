@@ -1,7 +1,9 @@
 # ELEC 3 – Node.js
 
 **Name:** Dan Justin C. Ferrer
+
 **Section:** IV-BSIT-B
+
 **Course:** ELEC 3 – Node.js
 
 ## Set 1 Activities
