@@ -26,3 +26,30 @@
 ### N3: File Manager
 ![N3 screenshot 1](set1/n3-file-manager/screenshots/Screenshot%202026-11-28%20140820.png)
 ![N3 screenshot 2](set1/n3-file-manager/screenshots/Screenshot%202026-11-28%20140928.png)
+
+## Set 2 Activities
+
+| Activity | Description | Folder | Run command |
+|---|---|---|---|
+| N4 | Basic HTTP server with routes and a 404 page | [set2/n4-server](set2/n4-server) | `cd set2/n4-server` then `node server.js` |
+| N5 | REST-style API with GET, POST, PUT, and DELETE endpoints | [set2/n5-api](set2/n5-api) | `cd set2/n5-api` then `node server.js` |
+| N6 | API with logger and JSON content-type middleware | [set2/n6-middleware](set2/n6-middleware) | `cd set2/n6-middleware` then `node server.js` |
+
+## Set 2 Screenshots
+
+### N4: Basic HTTP Server
+![N4 home page](set2/n4-server/screenshots/Screenshot%202026-12-06%20100605.png)
+![N4 about page](set2/n4-server/screenshots/Screenshot%202026-12-06%20100628.png)
+![N4 contact page](set2/n4-server/screenshots/Screenshot%202026-12-06%20100643.png)
+![N4 404 page](set2/n4-server/screenshots/Screenshot%202026-12-06%20100702.png)
+
+### N5: REST-style API
+See the endpoint list in [set2/n5-api/README.md](set2/n5-api/README.md).
+
+### N6: Middleware and API Testing
+![N6 screenshot 1](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105213.png)
+![N6 screenshot 2](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105223.png)
+![N6 screenshot 3](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105320.png)
+![N6 screenshot 4](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105455.png)
+![N6 screenshot 5](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105556.png)
+![N6 screenshot 6](set2/n6-middleware/screenshots/Screenshot%202026-12-06%20105643.png)
